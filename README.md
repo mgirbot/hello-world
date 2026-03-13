@@ -1,2 +1,2 @@
 # hello-world
-Este repositorio es para practicar el flujo de GitHub
+Esto es un ejemplo y relleeno para el ejemplo de la tarea de clase
